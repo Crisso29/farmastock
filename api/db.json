@@ -1,0 +1,366 @@
+{
+  "productos": [
+    {
+      "id": "101",
+      "sku": "MED-4821",
+      "codigoBarras": "7750123400101",
+      "nombre": "Paracetamol 500mg Caja x 20",
+      "categoria": "Analgésicos",
+      "costoCompra": 4.5,
+      "precioVenta": 8,
+      "stockActual": 12,
+      "stockMinimo": 20,
+      "esPerecedero": true,
+      "fechaVencimiento": "2027-08-15",
+      "activo": true
+    },
+    {
+      "id": "102",
+      "sku": "MED-1010",
+      "codigoBarras": "7750123400102",
+      "nombre": "Ibuprofeno 400mg Caja x 30",
+      "categoria": "Analgésicos",
+      "costoCompra": 6.2,
+      "precioVenta": 11.5,
+      "stockActual": 60,
+      "stockMinimo": 15,
+      "esPerecedero": true,
+      "fechaVencimiento": "2027-11-30",
+      "activo": true
+    },
+    {
+      "id": "103",
+      "sku": "MED-1025",
+      "codigoBarras": "7750123400103",
+      "nombre": "Naproxeno 550mg Caja x 10",
+      "categoria": "Analgésicos",
+      "costoCompra": 5,
+      "precioVenta": 9.9,
+      "stockActual": 30,
+      "stockMinimo": 10,
+      "esPerecedero": true,
+      "fechaVencimiento": "2028-01-20",
+      "activo": true
+    },
+    {
+      "id": "104",
+      "sku": "ANT-2001",
+      "codigoBarras": "7750123400104",
+      "nombre": "Amoxicilina 500mg Caja x 21",
+      "categoria": "Antibióticos",
+      "costoCompra": 9.8,
+      "precioVenta": 16.5,
+      "stockActual": 8,
+      "stockMinimo": 12,
+      "esPerecedero": true,
+      "fechaVencimiento": "2027-05-10",
+      "activo": true
+    },
+    {
+      "id": "105",
+      "sku": "ANT-2002",
+      "codigoBarras": "7750123400105",
+      "nombre": "Azitromicina 500mg Caja x 3",
+      "categoria": "Antibióticos",
+      "costoCompra": 7.4,
+      "precioVenta": 14,
+      "stockActual": 42,
+      "stockMinimo": 10,
+      "esPerecedero": true,
+      "fechaVencimiento": "2027-09-01",
+      "activo": true
+    },
+    {
+      "id": "106",
+      "sku": "VIT-3001",
+      "codigoBarras": "7750123400106",
+      "nombre": "Vitamina C 1g Tubo x 10",
+      "categoria": "Vitaminas",
+      "costoCompra": 8,
+      "precioVenta": 13.9,
+      "stockActual": 45,
+      "stockMinimo": 18,
+      "esPerecedero": true,
+      "fechaVencimiento": "2027-12-31",
+      "activo": true
+    },
+    {
+      "id": "107",
+      "sku": "VIT-3002",
+      "codigoBarras": "7750123400107",
+      "nombre": "Complejo B Frasco x 100",
+      "categoria": "Vitaminas",
+      "costoCompra": 12.5,
+      "precioVenta": 21,
+      "stockActual": 6,
+      "stockMinimo": 8,
+      "esPerecedero": true,
+      "fechaVencimiento": "2028-03-15",
+      "activo": true
+    },
+    {
+      "id": "108",
+      "sku": "HIG-4001",
+      "codigoBarras": "7750123400108",
+      "nombre": "Alcohol en gel 250ml",
+      "categoria": "Higiene",
+      "costoCompra": 3.8,
+      "precioVenta": 7.5,
+      "stockActual": 70,
+      "stockMinimo": 25,
+      "esPerecedero": true,
+      "fechaVencimiento": "2028-06-30",
+      "activo": true
+    },
+    {
+      "id": "109",
+      "sku": "HIG-4002",
+      "codigoBarras": "7750123400109",
+      "nombre": "Mascarilla KN95 Caja x 20",
+      "categoria": "Higiene",
+      "costoCompra": 10,
+      "precioVenta": 18,
+      "stockActual": 35,
+      "stockMinimo": 15,
+      "esPerecedero": false,
+      "fechaVencimiento": null,
+      "activo": true
+    },
+    {
+      "id": "110",
+      "sku": "EQU-5001",
+      "codigoBarras": "7750123400110",
+      "nombre": "Termómetro digital",
+      "categoria": "Equipos",
+      "costoCompra": 11,
+      "precioVenta": 19.9,
+      "stockActual": 4,
+      "stockMinimo": 6,
+      "esPerecedero": false,
+      "fechaVencimiento": null,
+      "activo": true
+    },
+    {
+      "id": "111",
+      "sku": "EQU-5002",
+      "codigoBarras": "7750123400111",
+      "nombre": "Tensiómetro de brazo",
+      "categoria": "Equipos",
+      "costoCompra": 85,
+      "precioVenta": 139,
+      "stockActual": 7,
+      "stockMinimo": 3,
+      "esPerecedero": false,
+      "fechaVencimiento": null,
+      "activo": true
+    },
+    {
+      "id": "112",
+      "sku": "EQU-5003",
+      "codigoBarras": "7750123400112",
+      "nombre": "Glucómetro con 25 tiras",
+      "categoria": "Equipos",
+      "costoCompra": 58,
+      "precioVenta": 95,
+      "stockActual": 7,
+      "stockMinimo": 4,
+      "esPerecedero": false,
+      "fechaVencimiento": null,
+      "activo": true
+    }
+  ],
+  "movimientos": [
+    {
+      "id": "1",
+      "productoId": "101",
+      "tipo": "ENTRADA",
+      "cantidad": 40,
+      "motivo": "Compra a proveedor",
+      "fecha": "2026-12-01T14:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "productoId": "101",
+      "tipo": "SALIDA",
+      "cantidad": 28,
+      "motivo": "Venta en mostrador",
+      "fecha": "2026-12-08T16:01:00.000Z"
+    },
+    {
+      "id": "3",
+      "productoId": "102",
+      "tipo": "ENTRADA",
+      "cantidad": 80,
+      "motivo": "Compra a proveedor",
+      "fecha": "2026-12-02T14:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "productoId": "102",
+      "tipo": "SALIDA",
+      "cantidad": 20,
+      "motivo": "Venta en mostrador",
+      "fecha": "2026-12-08T16:02:00.000Z"
+    },
+    {
+      "id": "5",
+      "productoId": "103",
+      "tipo": "ENTRADA",
+      "cantidad": 35,
+      "motivo": "Compra a proveedor",
+      "fecha": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "id": "6",
+      "productoId": "103",
+      "tipo": "SALIDA",
+      "cantidad": 5,
+      "motivo": "Venta en mostrador",
+      "fecha": "2026-12-08T16:03:00.000Z"
+    },
+    {
+      "id": "7",
+      "productoId": "104",
+      "tipo": "ENTRADA",
+      "cantidad": 30,
+      "motivo": "Compra a proveedor",
+      "fecha": "2026-12-04T14:00:00.000Z"
+    },
+    {
+      "id": "8",
+      "productoId": "104",
+      "tipo": "SALIDA",
+      "cantidad": 22,
+      "motivo": "Venta en mostrador",
+      "fecha": "2026-12-08T16:04:00.000Z"
+    },
+    {
+      "id": "9",
+      "productoId": "105",
+      "tipo": "ENTRADA",
+      "cantidad": 50,
+      "motivo": "Compra a proveedor",
+      "fecha": "2026-12-05T14:00:00.000Z"
+    },
+    {
+      "id": "10",
+      "productoId": "105",
+      "tipo": "SALIDA",
+      "cantidad": 8,
+      "motivo": "Venta en mostrador",
+      "fecha": "2026-12-08T16:05:00.000Z"
+    },
+    {
+      "id": "11",
+      "productoId": "106",
+      "tipo": "ENTRADA",
+      "cantidad": 60,
+      "motivo": "Compra a proveedor",
+      "fecha": "2026-12-05T14:00:00.000Z"
+    },
+    {
+      "id": "12",
+      "productoId": "106",
+      "tipo": "SALIDA",
+      "cantidad": 15,
+      "motivo": "Venta en mostrador",
+      "fecha": "2026-12-08T16:06:00.000Z"
+    },
+    {
+      "id": "13",
+      "productoId": "107",
+      "tipo": "ENTRADA",
+      "cantidad": 20,
+      "motivo": "Compra a proveedor",
+      "fecha": "2026-12-05T14:00:00.000Z"
+    },
+    {
+      "id": "14",
+      "productoId": "107",
+      "tipo": "SALIDA",
+      "cantidad": 14,
+      "motivo": "Venta en mostrador",
+      "fecha": "2026-12-08T16:07:00.000Z"
+    },
+    {
+      "id": "15",
+      "productoId": "108",
+      "tipo": "ENTRADA",
+      "cantidad": 100,
+      "motivo": "Compra a proveedor",
+      "fecha": "2026-12-05T14:00:00.000Z"
+    },
+    {
+      "id": "16",
+      "productoId": "108",
+      "tipo": "SALIDA",
+      "cantidad": 30,
+      "motivo": "Venta en mostrador",
+      "fecha": "2026-12-08T16:08:00.000Z"
+    },
+    {
+      "id": "17",
+      "productoId": "109",
+      "tipo": "ENTRADA",
+      "cantidad": 45,
+      "motivo": "Compra a proveedor",
+      "fecha": "2026-12-05T14:00:00.000Z"
+    },
+    {
+      "id": "18",
+      "productoId": "109",
+      "tipo": "SALIDA",
+      "cantidad": 10,
+      "motivo": "Venta en mostrador",
+      "fecha": "2026-12-08T16:09:00.000Z"
+    },
+    {
+      "id": "19",
+      "productoId": "110",
+      "tipo": "ENTRADA",
+      "cantidad": 12,
+      "motivo": "Compra a proveedor",
+      "fecha": "2026-12-05T14:00:00.000Z"
+    },
+    {
+      "id": "20",
+      "productoId": "110",
+      "tipo": "SALIDA",
+      "cantidad": 8,
+      "motivo": "Venta en mostrador",
+      "fecha": "2026-12-08T16:10:00.000Z"
+    },
+    {
+      "id": "21",
+      "productoId": "111",
+      "tipo": "ENTRADA",
+      "cantidad": 9,
+      "motivo": "Compra a proveedor",
+      "fecha": "2026-12-05T14:00:00.000Z"
+    },
+    {
+      "id": "22",
+      "productoId": "111",
+      "tipo": "SALIDA",
+      "cantidad": 2,
+      "motivo": "Venta en mostrador",
+      "fecha": "2026-12-08T16:11:00.000Z"
+    },
+    {
+      "id": "23",
+      "productoId": "112",
+      "tipo": "ENTRADA",
+      "cantidad": 10,
+      "motivo": "Compra a proveedor",
+      "fecha": "2026-12-05T14:00:00.000Z"
+    },
+    {
+      "id": "24",
+      "productoId": "112",
+      "tipo": "SALIDA",
+      "cantidad": 3,
+      "motivo": "Venta en mostrador",
+      "fecha": "2026-12-08T16:12:00.000Z"
+    }
+  ]
+}

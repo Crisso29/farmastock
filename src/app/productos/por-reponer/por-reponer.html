@@ -1,0 +1,20 @@
+<h2>
+  {{ productos().length }} {{ productos().length === 1 ? 'producto' : 'productos' }} por reponer
+</h2>
+
+<ul tabindex="0" aria-label="Productos por reponer">
+  @for (p of productos(); track p.id) {
+    <li [attr.data-categoria]="p.categoria">
+      <span class="tapa">{{ p.categoria }}</span>
+      <strong>{{ p.nombre }}</strong>
+      <div class="nivel">
+        <app-nivel-stock [stock]="p.stockActual" [minimo]="p.stockMinimo" />
+        <span>Quedan {{ p.stockActual }}</span>
+      </div>
+      <a routerLink="/kardex" [queryParams]="{ producto: p.id }">
+        <mat-icon>add</mat-icon>
+        Registrar ingreso
+      </a>
+    </li>
+  }
+</ul>

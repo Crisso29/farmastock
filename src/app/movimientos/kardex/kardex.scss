@@ -1,0 +1,123 @@
+.selector {
+  flex: 0 1 460px;
+}
+
+.panel {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  margin-bottom: 20px;
+  border-radius: 12px;
+  background: var(--bandeja);
+  overflow: hidden;
+}
+
+.existencias {
+  display: grid;
+  justify-items: start;
+  align-content: center;
+  gap: 6px;
+  padding: 20px 24px;
+  background: var(--normal);
+  color: #fff;
+
+  &.critico {
+    background: var(--mertiolate);
+  }
+
+  strong {
+    font-size: 56px;
+    font-stretch: 112%;
+    font-weight: 700;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+
+  app-nivel-stock {
+    background: #fff;
+  }
+}
+
+form {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 14px;
+  padding: 20px 24px 8px;
+}
+
+mat-button-toggle-group {
+  background: var(--gasa);
+}
+
+.campos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px 12px;
+  width: 100%;
+
+  button {
+    height: 48px;
+  }
+}
+
+.cantidad {
+  width: 130px;
+}
+
+.suma {
+  color: var(--normal);
+  font-weight: 650;
+}
+
+.resta {
+  color: var(--mertiolate);
+  font-weight: 650;
+}
+
+.saldo {
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.fecha-movil {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .selector,
+  .campos button {
+    flex: 1 1 100%;
+  }
+
+  .existencias strong {
+    font-size: 44px;
+  }
+
+  .mat-mdc-cell,
+  .mat-mdc-header-cell {
+    padding-inline: 6px;
+  }
+
+  form {
+    padding: 20px 16px;
+  }
+
+  /* La fecha baja junto al motivo para que entren todas las columnas. */
+  .mat-column-fecha,
+  .texto-revertir {
+    display: none;
+  }
+
+  .fecha-movil {
+    display: block;
+  }
+
+  .mat-column-acciones .mat-icon {
+    margin: 0;
+  }
+}

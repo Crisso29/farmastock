@@ -1,0 +1,213 @@
+@use '@angular/material' as mat;
+
+/*
+ * Paleta de botica: azul de metileno para la marca, mertiolate para lo crítico
+ * y blanco gasa de fondo. El verde solo significa "stock normal".
+ */
+:root {
+  --metileno: #1b3fab;
+  --metileno-oscuro: #10256b;
+  --metileno-claro: #e6ebfa;
+  --mertiolate: #c4213f;
+  --mertiolate-claro: #fde8ec;
+  --normal: #0f7a55;
+  --normal-claro: #dff3ea;
+  --gasa: #ffffff;
+  --bandeja: #f3f4f8;
+  --linea: #dfe2ec;
+  --tinta: #141a2e;
+  --tinta-suave: #565e78;
+  --radio: 8px;
+}
+
+html {
+  color-scheme: light;
+  @include mat.theme(
+    (
+      color: mat.$blue-palette,
+      typography: 'Archivo Variable, Segoe UI, sans-serif',
+      density: -2,
+    )
+  );
+  @include mat.theme-overrides(
+    (
+      primary: var(--metileno),
+      error: var(--mertiolate),
+      surface: var(--gasa),
+      on-surface: var(--tinta),
+      on-surface-variant: var(--tinta-suave),
+      outline: #8c94ad,
+      outline-variant: var(--linea),
+      secondary-container: var(--metileno-claro),
+      on-secondary-container: var(--metileno-oscuro),
+      surface-container-highest: var(--linea),
+    )
+  );
+  @include mat.button-overrides(
+    (
+      filled-container-shape: var(--radio),
+      outlined-container-shape: var(--radio),
+      text-container-shape: var(--radio),
+    )
+  );
+  @include mat.dialog-overrides(
+    (
+      container-shape: 16px,
+      container-color: var(--gasa),
+      subhead-size: 22px,
+      subhead-weight: 650,
+    )
+  );
+  @include mat.table-overrides(
+    (
+      background-color: transparent,
+      header-headline-color: var(--tinta-suave),
+      header-headline-size: 13px,
+      row-item-outline-color: var(--linea),
+    )
+  );
+  @include mat.button-toggle-overrides(
+    (
+      shape: var(--radio),
+      selected-state-background-color: var(--metileno),
+      selected-state-text-color: var(--gasa),
+    )
+  );
+  @include mat.slide-toggle-overrides(
+    (
+      label-text-size: 15px,
+      unselected-track-color: var(--bandeja),
+    )
+  );
+  @include mat.paginator-overrides(
+    (
+      container-background-color: transparent,
+    )
+  );
+}
+
+body {
+  margin: 0;
+  background: var(--gasa);
+  color: var(--tinta);
+  font:
+    15px/1.5 'Archivo Variable',
+    'Segoe UI',
+    sans-serif;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-stretch: 112%;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+h2 {
+  font-size: 18px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--metileno);
+  outline-offset: 2px;
+}
+
+/* Piezas compartidas por las pantallas. */
+.pagina {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 24px clamp(16px, 3vw, 40px) 40px;
+}
+
+.encabezado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-bottom: 20px;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+}
+
+mat-slide-toggle .mdc-form-field > label {
+  padding-left: 10px;
+}
+
+.crece {
+  flex: 1 1 260px;
+}
+
+.ancho-total {
+  width: 100%;
+}
+
+.tabla-contenedor {
+  position: relative;
+  overflow-x: auto;
+}
+
+.secundario {
+  color: var(--tinta-suave);
+  font-size: 13px;
+}
+
+.numero {
+  font-variant-numeric: tabular-nums;
+
+  &.mat-mdc-cell,
+  &.mat-mdc-header-cell {
+    text-align: right;
+  }
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+
+  &.normal {
+    background: var(--normal-claro);
+    color: var(--normal);
+  }
+
+  &.critico {
+    background: var(--mertiolate-claro);
+    color: var(--mertiolate);
+  }
+}
+
+.vacio {
+  padding: 48px 16px;
+  text-align: center;
+  color: var(--tinta-suave);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Campos blancos sobre fondos de color. */
+.panel .mat-mdc-text-field-wrapper {
+  background: var(--gasa);
+  border-radius: 4px;
+}

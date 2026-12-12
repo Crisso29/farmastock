@@ -1,0 +1,96 @@
+mat-progress-bar {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 1;
+}
+
+.tabla-contenedor {
+  margin-top: 12px;
+}
+
+td.mat-mdc-cell {
+  padding-block: 8px;
+}
+
+tr.mat-mdc-row:hover {
+  background: var(--bandeja);
+}
+
+.nombre {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.stock {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cantidad {
+  display: grid;
+  min-width: 52px;
+  line-height: 1.25;
+
+  b {
+    font-size: 17px;
+    font-weight: 650;
+  }
+}
+
+.numero-izq {
+  font-variant-numeric: tabular-nums;
+}
+
+.acciones {
+  display: flex;
+  justify-content: flex-end;
+  color: var(--tinta-suave);
+}
+
+/* En el celular cada fila pasa a ser una ficha: nombre y precio arriba, stock abajo. */
+@media (max-width: 720px) {
+  .mat-mdc-header-row,
+  .mat-column-categoria,
+  .mat-column-vence {
+    display: none;
+  }
+
+  tr.mat-mdc-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    height: auto;
+    padding-block: 10px;
+    border-bottom: 1px solid var(--linea);
+  }
+
+  td.mat-mdc-cell {
+    padding: 4px 0;
+    border: 0;
+  }
+
+  .mat-column-producto {
+    order: 1;
+  }
+
+  .mat-column-precio {
+    order: 2;
+  }
+
+  .mat-column-stock {
+    order: 3;
+    align-self: center;
+  }
+
+  .mat-column-acciones {
+    order: 4;
+  }
+
+  .stock {
+    gap: 8px;
+
+    .badge {
+      display: none;
+    }
+  }
+}

@@ -1,0 +1,34 @@
+<aside>
+  <a class="marca" routerLink="/productos">
+    <span class="capsula" aria-hidden="true"></span>
+    FarmaStock
+  </a>
+
+  <nav aria-label="Principal">
+    @for (enlace of enlaces; track enlace.ruta) {
+      <a [routerLink]="enlace.ruta" routerLinkActive="activo" ariaCurrentWhenActive="page">
+        <mat-icon>{{ enlace.icono }}</mat-icon>
+        {{ enlace.texto }}
+      </a>
+    }
+  </nav>
+
+  @if (cola.pendientes().length; as total) {
+    <button class="pendientes" (click)="cola.sincronizar()">
+      <mat-icon>cloud_off</mat-icon>
+      <span>{{ total }} sin enviar</span>
+    </button>
+  }
+
+  <label class="rol">
+    <span>Trabajas como</span>
+    <select [value]="sesion.rol()" (change)="sesion.rol.set($any($event.target).value)">
+      <option value="ADMIN">Administrador</option>
+      <option value="OPERADOR">Operador</option>
+    </select>
+  </label>
+</aside>
+
+<main>
+  <router-outlet />
+</main>

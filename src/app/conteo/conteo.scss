@@ -1,0 +1,60 @@
+.lector {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 28px clamp(16px, 4vw, 40px);
+  border-radius: 12px;
+  background: var(--metileno);
+  color: #fff;
+
+  label {
+    font-size: 18px;
+    font-stretch: 112%;
+    font-weight: 650;
+  }
+
+  input {
+    box-sizing: border-box;
+    width: 100%;
+    height: 64px;
+    padding: 0 20px;
+    border: 0;
+    border-radius: var(--radio);
+    background: #fff;
+    color: var(--tinta);
+    font: inherit;
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    font-variant-numeric: tabular-nums;
+
+    &::placeholder {
+      color: #a3abc2;
+      font-weight: 400;
+    }
+
+    &:focus-visible {
+      outline-color: #a9bcff;
+    }
+  }
+}
+
+td.mat-mdc-cell {
+  padding-block: 10px;
+}
+
+.nombre {
+  font-weight: 600;
+}
+
+.contado {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+@media (max-width: 720px) {
+  .mat-mdc-cell,
+  .mat-mdc-header-cell {
+    padding-inline: 6px;
+  }
+}
